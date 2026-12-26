@@ -1,5 +1,7 @@
 # Teal 95
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/teal-95)
+
 A dark [Omarchy](https://omarchy.org) theme that remembers the mid-nineties desktop: charcoal grays, silver text, raised edges, navy menu highlights and plenty of teal.
 
 ![Teal 95](preview.png)
